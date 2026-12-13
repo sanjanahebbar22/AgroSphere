@@ -293,8 +293,8 @@ This repository is a prototype/demo and should not be represented as a fully ope
 ## Contributors
 
 - **Hemanth Gowda S B** — Project Lead & AI Engineer
-- **Sanjana Hebbar K M** — Frontend Architect
-- **Karthik Reddy** — Backend & Data Specialist
+- **Sanjana Hebbar K M** — Frontend Architect & Backend Framework
+- **Karthik Reddy** —  Data Specialist
 
 ---
 
